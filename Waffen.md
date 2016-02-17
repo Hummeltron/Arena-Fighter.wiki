@@ -19,23 +19,34 @@ Die Waffen im Detail sind auf den folgenden Seiten festgelegt.
 
 
 
-
-Durch das Hinzufügen von Überschriften (Format > Absatzstile) erscheinen diese im Inhaltsverzeichnis.
-
-
-
-
 WAFFE
 
 STATLINE
 RANGE
 PIC(DESIGN THEORY)
 Comment
-Moveset
-Moveset Stats
+Moveset namen
+Jab			neutral A			
+Dash Attack		Sprint A
+FTilt			Tilt stick Forward A  
+DTilt			Tilt stick downward A
+UTilt			Tilt stick upward A
+NAir			Neutral air
+FAir			Forward air
+Dair			Down air
+Bair			Back air
+Uair			up air
+FThrow			Forward Throw
+DThrow			Down Throw
+BThrow			Back Throw
+UThrow			Up Throw
+Fsmash			Forward Smash
+Dsmash			Down Smash
+Usmash			Up Smash
+
 
 
-Longsword
+**Longsword**
 Der klassische Allrounder.
 
 
@@ -59,7 +70,7 @@ Fsmash			Forward Smash
 Dsmash			Down Smash
 Usmash			Up Smash
 
-Broadaxe
+**Broadaxe**
 Brutaaaaaaaal
 
 4 Speed , 3 Knockback , 7 Damage , 4 Range
@@ -84,7 +95,7 @@ Usmash			Up Smash
 
 
 
-Hammer
+**Hammer**
 Hammertime.
 
 4 Speed , 7 Knockback , 3 Damage , 4 Range
@@ -107,7 +118,7 @@ Fsmash			Forward Smash
 Dsmash			Down Smash
 Usmash			Up Smash		
 
-Halberd
+**Halberd**
 Swoosh , Swoosh , Swoosh
 
 2 Speed , 5 Knockback , 5 Damage , 7 Range
@@ -131,7 +142,7 @@ Fsmash			Forward Smash
 Dsmash			Down Smash
 Usmash			Up Smash
 
-Trident
+**Trident**
 Ouch , don’t , DON’T , OUCH 
 
 3 Speed , 5 Knockback , 5 Damage , 7 Range
@@ -155,7 +166,7 @@ Dsmash			Down Smash
 Usmash			Up Smash		
 
 
-Dagger
+**Dagger**
 Come at me , bro 
 
 7 Speed , 4 Knockback , 6 Damage , 2 Range
